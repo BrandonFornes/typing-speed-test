@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Typing Speed Test</title>
+  <link rel="stylesheet" href="./style.css">
+  <!--Font Family-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+
+
+
+<body class="background">
+  <header class="header header-mobile">
+    <img src="./assets/images/logo-large.svg" class="desktop-only">
+    <img src="./assets/images/logo-small.svg" class="img-mobile">
+    <span class="personal_best-section">
+      <img src="./assets/images/icon-personal-best.svg" alt="" aria-hidden="true">
+      <span class="personal_best"><span class="desktop-only">Personal</span>Best: 0 WPM</span>
+    </span>
+    
+  </header>
+  <main class="display">
+    <div class="stats">
+      <div class="wpm">WPM: 0</div>
+      <div class="accuracy">Accuracy: 100%</div>
+      <div class="time">Time: 1:00</div>
+    </div>
+  
+    <div class="difficulty">
+      <div class="difficulty-select desktop-only">Difficulty:
+        <button onclick="setDifficulty('easy')"  class="btn-easy">Easy</button>
+        <button onclick="setDifficulty('medium')" class="btn-medium">Medium</button>
+        <button onclick="setDifficulty('hard')" class="btn-hard">Hard</button>
+      </div>
+      <!-- Mobile -->
+      <select class="difficulty-select-mobile mobile-only" onchange="setDifficulty(this.value)">
+        <option value="" disabled selected>Difficulty:</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+
+    <div class="mode">
+      <div class="mode-select desktop-only">Mode:
+      <button onclick="setMode('time')" class="time-mode">Timed(60s)</button>
+      <button onclick="setMode('passage')" class="passage-mode">Passage</button>
+      </div>
+      <!-- Mobile -->
+      <select class="mode-select-mobile mobile-only" onchange="setMode(this.value)">
+        <option value="time" disabled selected>Mode:</option>
+        <option value="time">Timed(60s)</option>
+        <option value="passage">Passage</option>
+      </select>
+    </div>
+  </main>
+  <hr>
+
+  <div class="main-page">
+    <div class="passage-text"></div>
+    <div class="overlay hidden">
+      <button onclick="startWithButton()">Start typing test</button>
+      <span>Or click the text and start typing</span>
+    </div>
+
+
+  </div>
+
+  <div class="restart hidden">
+    <button onclick="restartTest()">Restart Test</button>
+  </div>
+
+
+
+
+  <script src="./index.js"></script>
+</body>
+</html>

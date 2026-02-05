@@ -1,0 +1,382 @@
+.background{
+    background-color: rgb(22, 22, 27);
+    font-family: 'Sora', sans-serif;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    color: gray;
+    
+}
+.display{
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin-top: 40px;
+}
+.stats{
+    display: flex;
+    font-size: 20px;
+    margin-left: 50px;
+    
+    color: gray;
+
+}
+
+.accuracy, .wpm,.time {
+    margin-right: 30px;
+}
+
+.mobile-only, .img-mobile {
+  display: none;
+}
+
+.difficulty{
+    font-size: 16px;
+    margin-left: 150px;
+    align-items: center;
+}
+.difficulty-select{
+    color: gray;
+ 
+}
+.difficulty button{
+    background-color: rgb(30, 30, 50);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.difficulty button:hover{
+    background-color: rgb(100, 100, 250);
+}
+.difficulty button:focus{
+     outline: 1px rgb(240, 240, 240) solid;
+}
+
+.difficulty button.button-selected{
+    background-color: rgb(80, 80, 200);
+}
+
+.mode{
+    display: inline-flex;
+    margin-left: 150px;
+    align-items: center;
+}
+.mode-select{
+    color: gray;
+}
+.mode button{
+    background-color: rgb(30, 30, 50);
+    color: rgb(255, 255, 255);   
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 20px;
+    
+}
+
+.mode button:hover{
+    background-color: rgb(100, 100, 250);
+}
+.mode button:focus{
+     outline: 1px rgb(240, 240, 240) solid;
+}
+
+.mode button.button-selected{
+    background-color: rgb(80, 80, 200);
+}
+
+.main-page{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    cursor: pointer;
+    
+}
+.passage-text{
+    color: rgb(255, 255, 255);   
+    font-size: 38px;
+    padding: 20px;
+
+}
+.passage-text.blurry{
+    filter: blur(6px);
+    transition: filter 0.3s ease;
+}
+
+.overlay{
+    position:absolute;
+    display: flex;
+    color: rgb(255, 255, 255); 
+    flex-direction: column;
+}
+.overlay button{
+    background-color: rgb(80, 80, 200);
+    color: rgb(255, 255, 255);   
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    
+}
+.overlay button:hover{
+    background-color: rgb(100, 100, 250);
+}
+.overlay button:focus{
+     outline: 1px rgb(240, 240, 240) solid;
+}
+
+.overlay.hidden{
+    display: none;
+}
+
+.correctLetter{
+    color:green;
+}
+.incorrectLetter{
+    color:red;
+    text-decoration: underline;
+}
+
+.currentLetter{
+    background-color: rgb(46, 42, 42);
+    color: gray;
+}
+
+.restart{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.restart button{
+    background-color: rgb(80, 80, 200);
+    color: rgb(255, 255, 255);   
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.restart button:hover{
+    background-color: rgb(100, 100, 250);
+}
+.restart.hidden{
+    display: none;
+}
+
+/* Results Page Styles */
+.results-background{
+    background-color: rgb(22, 22, 27);
+    font-family: 'Sora', sans-serif;
+}
+.text-motivational h1,p{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.text-motivational h1{
+    color:white;
+}
+.text-motivational p{
+    color: gray;
+    font-size: 20px;
+}
+.img-result{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.display-stats{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.results-stats{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: white;
+   
+    
+    height: 200px;
+}
+.final-wpm, .final-accuracy, .final-correct {
+    width: 110px;
+    height: 60px;
+    border: 1px solid;
+    border-radius: 7%;
+    padding: 14px;
+    font-size: 20px;
+    color:gray;
+    margin-left: 30px;
+}
+
+.final-wpm .var {
+    color: white;
+}
+
+.perfectScore, .correct{
+    color:rgb(14, 212, 14);
+}
+.imperfectScore, .incorrect{
+    color : rgb(205, 74, 74)
+
+}
+
+.line{
+    display:block;
+}
+.restart-game{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+
+}
+.restart-test-btn{
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+    border-radius: 20px;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+}
+.img-restart{
+    filter: invert(1);
+}
+
+@media (max-width: 768px) {
+
+    .desktop-only{
+        display: none !important;
+    }
+
+    .header.header-mobile{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .img-mobile{
+        display: flex;
+        height: 28px;
+        flex-shrink: 0;
+    }
+    .personal_best-section {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    }
+    
+    .mobile-only {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: rgb(30, 30, 50);
+    color: white;
+    border: none;
+    border-radius: 6px;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  /* ===== TOP CONTROLS ===== */
+  .display {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .stats {
+    margin-left: 0;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+
+  }
+
+
+.difficulty,.mode {
+    flex: 1;
+    max-width: 48%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .difficulty button,
+  .mode button {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  /* ===== MAIN TEXT ===== */
+  .passage-text {
+    font-size: 22px;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .main-page {
+    width: 95%;
+  }
+
+  /* ===== OVERLAY ===== */
+  .overlay {
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* ===== RESULTS PAGE ===== */
+  .results-stats {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+  }
+
+  .final-wpm,
+  .final-accuracy,
+  .final-correct {
+    width: 80%;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .text-motivational h1 {
+    font-size: 22px;
+  }
+
+  .text-motivational p {
+    font-size: 16px;
+    padding: 0 15px;
+  }
+
+  .restart-test-btn {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+}

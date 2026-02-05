@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Results | Typing Speed Test</title>
+  <link rel="stylesheet" href="./style.css">
+  <!--Font Family-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+</head>
+
+
+
+<body class="results-background">
+  <header class="header">
+    <img src="./assets/images/logo-large.svg" alt="Typing Speed Test Logo">
+    <span>
+      <img src="./assets/images/icon-personal-best.svg" alt="" aria-hidden="true">
+      <span class="personal_best">Personal Best: 0 WPM</span>
+    </span>
+    
+  </header>
+  
+    <main class="display-stats">
+        <div class="img-result">
+            <img src="./assets/images/icon-completed.svg">
+        </div>
+        <div class="text-motivational">
+            <h1>Congratulations!</h1>
+            <p>Solid run. Keep trying, i trust you.</p>
+        </div>
+        <div class="results-stats">
+            <div class="final-wpm">
+                <span class="text line">WPM:</span>
+                <span class="var line"></span>
+            </div>
+
+            <div class="final-accuracy">
+                <span class="text line">Accuracy:</span>
+                <span class="var line"></span>
+            </div>
+            <div class="final-correct">
+                <span class="text line">Characters</span>
+                <span class="correct "></span>/<span class="incorrect"></span>
+            </div>
+        </div>
+        <div class="restart-game">
+        <button onclick="window.location.href='index.html'" class="restart-test-btn">Beat this score
+            <img src="./assets/images/icon-restart.svg" class="img-restart">
+        </button>
+        </div>
+    </main>
+  
+
+
+
+
+  <script src="./results.js"></script>
+</body>
+</html>
