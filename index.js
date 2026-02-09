@@ -50,7 +50,7 @@ function choosePassage(){
     let random = Math.floor(Math.random() * 10 + 1);
     let settings = {};
     //Fetch data from JSON file
-    fetch('./data.json')
+    fetch('data.json')
         .then(response => response.json())
         .then(data => {
             settings = data;
